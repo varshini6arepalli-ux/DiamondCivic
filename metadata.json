@@ -1,0 +1,9 @@
+{
+  "name": "DiamondCivic",
+  "description": "Next-gen smart city issue tracking with AI analysis and geospatial visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
